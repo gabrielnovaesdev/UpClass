@@ -1,20 +1,23 @@
 <div align="center">
 
-<img src=".github/assets/banner.svg" alt="Upclass: iPhones e acessórios com procedência garantida" width="100%">
+<img src=".github/readme/banner.svg" alt="Upclass: iPhones e acessórios com procedência garantida" width="100%">
 
 <br>
 
-<a href="https://upclass-beta.vercel.app/"><img src="https://img.shields.io/badge/ver_ao_vivo-upclass--beta.vercel.app-fc39ce?style=for-the-badge&labelColor=000229" alt="Ver ao vivo"></a>
-<img src="https://img.shields.io/badge/three.js-0.186-80ffff?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=000229" alt="three.js">
-<img src="https://img.shields.io/badge/GSAP-3.15-063ff1?style=for-the-badge&logo=greensock&logoColor=white&labelColor=000229" alt="GSAP">
-<img src="https://img.shields.io/badge/Lenis-1.3-a4a3bd?style=for-the-badge&labelColor=000229" alt="Lenis">
-<img src="https://img.shields.io/badge/Vite-8-d92b82?style=for-the-badge&logo=vite&logoColor=white&labelColor=000229" alt="Vite">
+<p>Site da <b>Upclass</b>, marca de iPhones e acessórios com procedência garantida: raio 3D em WebGL, filme da marca guiado pela rolagem e palavras em perspectiva com objetos 3D.</p>
+
+<a href="https://upclass-beta.vercel.app/"><img src="https://img.shields.io/badge/ver_ao_vivo-upclass--beta.vercel.app-fc39ce?style=for-the-badge&labelColor=0b0b0c" alt="Ver o site ao vivo"></a>
+
+<img src="https://img.shields.io/badge/three.js-0.186-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=threedotjs&logoColor=fc39ce" alt="three.js 0.186">
+<img src="https://img.shields.io/badge/GSAP-3.15-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=greensock&logoColor=fc39ce" alt="GSAP 3.15">
+<img src="https://img.shields.io/badge/Lenis-1.3-1a1a1c?style=for-the-badge&labelColor=0b0b0c" alt="Lenis 1.3">
+<img src="https://img.shields.io/badge/Vite-8-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=vite&logoColor=fc39ce" alt="Vite 8">
 
 <br>
 
 <sub>
 
-**[Sobre](#-sobre)** &nbsp;·&nbsp; **[Destaques](#-destaques)** &nbsp;·&nbsp; **[Rodando](#-rodando-localmente)** &nbsp;·&nbsp; **[Contatos](#-onde-preencher-os-contatos)** &nbsp;·&nbsp; **[Estrutura](#-estrutura)** &nbsp;·&nbsp; **[Acessibilidade](#-acessibilidade-e-desempenho)**
+**[Sobre](#-sobre)** &nbsp;·&nbsp; **[Destaques](#-destaques)** &nbsp;·&nbsp; **[Rodando localmente](#-rodando-localmente)** &nbsp;·&nbsp; **[Estrutura](#-estrutura)**
 
 </sub>
 
@@ -22,7 +25,9 @@
 
 <br>
 
-<a href="https://upclass-beta.vercel.app/"><img src="public/video/preview-poster.webp" alt="Dois raios em 3D, um azul e um rosa, sobre um fundo roxo com faíscas" width="100%"></a>
+<a href="https://upclass-beta.vercel.app/"><img src="public/video/preview-poster.webp" alt="Hero da Upclass com o logotipo em letras grandes sobre luz roxa" width="100%"></a>
+
+<br>
 
 ## ◆ Sobre
 
@@ -90,3 +95,13 @@ As seções calmas, os detalhes, a coleção e o rodapé compartilham o mesmo fu
 <br>
 
 <div align="center"><sub>Site por <a href="https://github.com/gabrielnovaesdev">Gabriel Novaes</a></sub></div>
+
+<br>
+
+---
+
+<div align="center">
+
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+
+</div>
